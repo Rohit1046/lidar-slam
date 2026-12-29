@@ -25,13 +25,15 @@ include(CTest)
 option(BUILD_TESTS "Build the test suite" ON)
 option(BUILD_VIZ "Build the visualization tools" ON)
 
-if(BUILD_TESTS)
-    add_subdirectory(tests)
-endif()
+# if(BUILD_TESTS)
+#     add_subdirectory(tests)
+# endif()
 
-if(BUILD_VIZ)
-    add_subdirectory(viz)
-endif()
+# if(BUILD_VIZ)
+#     add_subdirectory(viz)
+# endif()
+
+# TODO: uncomment above when added
 
 # TODO: add option for GTSAM once included 
 
